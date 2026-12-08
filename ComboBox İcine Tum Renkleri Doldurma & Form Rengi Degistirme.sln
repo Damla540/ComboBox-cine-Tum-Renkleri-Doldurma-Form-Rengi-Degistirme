@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComboBox İcine Tum Renkleri Doldurma & Form Rengi Degistirme", "ComboBox İcine Tum Renkleri Doldurma & Form Rengi Degistirme.csproj", "{89FA893E-C716-4BA2-9291-D9D98CCF82F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89FA893E-C716-4BA2-9291-D9D98CCF82F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89FA893E-C716-4BA2-9291-D9D98CCF82F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89FA893E-C716-4BA2-9291-D9D98CCF82F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89FA893E-C716-4BA2-9291-D9D98CCF82F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A42D2AEE-05E9-4BE9-8E31-B73E4364A6F2}
+	EndGlobalSection
+EndGlobal
